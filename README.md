@@ -412,3 +412,4 @@ Installs: 72 | Stars: 758 | Last update: 26 Jul 2024
 Extends GitHub pages with math, diagrams, embedded YouTube videos etc.
 
 Installs: 426 | Stars: 91 | Last update: n/a
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, and DeepSeek conversations to PDF, Markdown, and JSON.
